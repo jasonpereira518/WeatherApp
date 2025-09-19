@@ -11,6 +11,15 @@
 		40776B462C519808002F74C5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B452C519808002F74C5 /* ContentView.swift */; };
 		40776B482C51980A002F74C5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 40776B472C51980A002F74C5 /* Assets.xcassets */; };
 		40776B4B2C51980A002F74C5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 40776B4A2C51980A002F74C5 /* Preview Assets.xcassets */; };
+		40776B532C51996A002F74C5 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B522C519969002F74C5 /* LocationManager.swift */; };
+		40776B562C519B78002F74C5 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B552C519B78002F74C5 /* WelcomeView.swift */; };
+		40776B582C519DE3002F74C5 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B572C519DE3002F74C5 /* LoadingView.swift */; };
+		40776B5A2C51A5B7002F74C5 /* WeatherManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B592C51A5B7002F74C5 /* WeatherManager.swift */; };
+		40776B5C2C51E013002F74C5 /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B5B2C51E013002F74C5 /* WeatherView.swift */; };
+		40776B5E2C51E04F002F74C5 /* ModelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B5D2C51E04F002F74C5 /* ModelData.swift */; };
+		40776B602C51E08F002F74C5 /* weatherData.json in Resources */ = {isa = PBXBuildFile; fileRef = 40776B5F2C51E08F002F74C5 /* weatherData.json */; };
+		40776B622C51E4DE002F74C5 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B612C51E4DE002F74C5 /* Extensions.swift */; };
+		40776B652C51F883002F74C5 /* WeatherRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40776B642C51F883002F74C5 /* WeatherRow.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +28,15 @@
 		40776B452C519808002F74C5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		40776B472C51980A002F74C5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		40776B4A2C51980A002F74C5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		40776B522C519969002F74C5 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		40776B552C519B78002F74C5 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		40776B572C519DE3002F74C5 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		40776B592C51A5B7002F74C5 /* WeatherManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherManager.swift; sourceTree = "<group>"; };
+		40776B5B2C51E013002F74C5 /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
+		40776B5D2C51E04F002F74C5 /* ModelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelData.swift; sourceTree = "<group>"; };
+		40776B5F2C51E08F002F74C5 /* weatherData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = weatherData.json; sourceTree = "<group>"; };
+		40776B612C51E4DE002F74C5 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		40776B642C51F883002F74C5 /* WeatherRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherRow.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,10 +69,13 @@
 		40776B422C519808002F74C5 /* WeatherApp */ = {
 			isa = PBXGroup;
 			children = (
+				40776B632C51F867002F74C5 /* Components */,
 				40776B432C519808002F74C5 /* WeatherAppApp.swift */,
-				40776B452C519808002F74C5 /* ContentView.swift */,
+				40776B542C519B0A002F74C5 /* Views */,
+				40776B512C519946002F74C5 /* Managers */,
 				40776B472C51980A002F74C5 /* Assets.xcassets */,
 				40776B492C51980A002F74C5 /* Preview Content */,
+				40776B612C51E4DE002F74C5 /* Extensions.swift */,
 			);
 			path = WeatherApp;
 			sourceTree = "<group>";
@@ -63,8 +84,38 @@
 			isa = PBXGroup;
 			children = (
 				40776B4A2C51980A002F74C5 /* Preview Assets.xcassets */,
+				40776B5D2C51E04F002F74C5 /* ModelData.swift */,
+				40776B5F2C51E08F002F74C5 /* weatherData.json */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		40776B512C519946002F74C5 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				40776B522C519969002F74C5 /* LocationManager.swift */,
+				40776B592C51A5B7002F74C5 /* WeatherManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		40776B542C519B0A002F74C5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				40776B452C519808002F74C5 /* ContentView.swift */,
+				40776B552C519B78002F74C5 /* WelcomeView.swift */,
+				40776B572C519DE3002F74C5 /* LoadingView.swift */,
+				40776B5B2C51E013002F74C5 /* WeatherView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		40776B632C51F867002F74C5 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				40776B642C51F883002F74C5 /* WeatherRow.swift */,
+			);
+			path = Components;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -126,6 +177,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				40776B4B2C51980A002F74C5 /* Preview Assets.xcassets in Resources */,
+				40776B602C51E08F002F74C5 /* weatherData.json in Resources */,
 				40776B482C51980A002F74C5 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -137,8 +189,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				40776B5A2C51A5B7002F74C5 /* WeatherManager.swift in Sources */,
+				40776B622C51E4DE002F74C5 /* Extensions.swift in Sources */,
 				40776B462C519808002F74C5 /* ContentView.swift in Sources */,
 				40776B442C519808002F74C5 /* WeatherAppApp.swift in Sources */,
+				40776B532C51996A002F74C5 /* LocationManager.swift in Sources */,
+				40776B652C51F883002F74C5 /* WeatherRow.swift in Sources */,
+				40776B582C519DE3002F74C5 /* LoadingView.swift in Sources */,
+				40776B5E2C51E04F002F74C5 /* ModelData.swift in Sources */,
+				40776B5C2C51E013002F74C5 /* WeatherView.swift in Sources */,
+				40776B562C519B78002F74C5 /* WelcomeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
